@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment_2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <form id="registrationForm">
+
+        <p>
+            <label for="first_name">First Name</label>
+            <input type="text" id="first_name" placeholder="Enter First Name">
+        <div id="firstNameError"></div>
+        </p>
+
+        <p>
+            <label for="last_name">Last Name</label>
+            <input type="text" id="last_name" placeholder="Enter Last Name">
+        </p>
+
+        <p>
+            <label for="family_name">Surname/Family Name</label>
+            <input type="text" id="family_name" placeholder="Enter Surname Name">
+        </p>
+
+        <p>
+            <label for="email">Email</label>
+            <input type="text" id="email" placeholder="Enter Email">
+        <div id="emailError"></div>
+        </p>
+
+        <p>
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter Password">
+        <div id="passwordError"></div>
+        </p>
+
+        <p>
+            <label for="confirm_password">Confirm Password</label>
+            <input type="password" id="confirm_password" placeholder="Confirm Password">
+        <div id="confirmPasswordError"></div>
+        </p>
+
+        <p>
+            <label>Gender</label><br>
+            <input type="radio" name="gender" value="Male"> Male<br>
+            <input type="radio" name="gender" value="Female"> Female<br>
+            <input type="radio" name="gender" value="Other"> Other
+        <div id="genderError"></div>
+        </p>
+
+        <p>
+            <label for="country">Country</label>
+            <select id="country">
+                <option value="">Select Your Country</option>
+                <option value="Pakistan">Pakistan</option>
+                <option value="USA">United States</option>
+                <option value="UK">United Kingdom</option>
+                <option value="Canada">Canada</option>
+                <option value="India">India</option>
+                <option value="Bangladesh">Bangladesh</option>
+            </select>
+        <div id="countryError"></div>
+        </p>
+
+        <p>
+            <input type="checkbox" id="terms">
+            <label for="terms">I agree to the Terms and Conditions</label>
+        <div id="termsError"></div>
+        </p>
+
+        <button type="submit" id="submitBtn" disabled>Submit</button>
+
+    </form>
+
+    <div id="result"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

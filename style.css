@@ -1,0 +1,15 @@
+.error {
+    color: red;
+    font-size: 13px;
+}
+
+button {
+    padding: 8px 15px;
+}
+
+.summary {
+    border: 1px solid green;
+    padding: 15px;
+    margin-top: 20px;
+    width: 300px;
+}
